@@ -18,3 +18,15 @@ comboItems.forEach(function (item) {
         }
     })
 })
+
+flatpickr('#depart', {
+    locale: 'ko',
+    dateFormat: 'Y-m-d',
+    minDate: 'today'
+});
+
+flatpickr('#return', {
+    locale: 'ko',
+    dateFormat: 'Y-m-d',
+    minDate: 'today'
+});

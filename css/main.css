@@ -103,6 +103,8 @@
 
 .combo-btn {
     position: relative;
+    padding-left: 32px;
+    padding-right: 32px;
 }
 
 .combo-list {
@@ -114,10 +116,11 @@
     width: 100%;
     margin-top: 8px;
     padding: 8px;
-    border: 1px solid var(--border);
+    border: 1px solid rgba(255,255,255,0.2);
     border-radius: 12px;
-    background: var(--header-bg);
-    color: var(--text);
+    background: rbga(11,16,32,0.85);
+    backdrop-filter: blur(12px);
+    color: #ffffff;
 }
 
 .combo-list.open {
@@ -135,12 +138,12 @@
 
 .combo-list li:hover,
 .combo-list .selected {
-    background: var(--bg);
+    background: rgba(255,255,255,0.1);
 }
 
 .combo-list .code {
     font-weight: 700;
-    color: var(--primary);
+    color: #ffffff;
 }
 
 .combo-list .disabled {
@@ -220,4 +223,10 @@
     .ticket-box {
         grid-template-columns: 1fr;
     }
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.selected:hover {
+    background: var(--primary);
+    border-color: var(--primary);
 }
