@@ -37,6 +37,62 @@
         </div>
         <button type="button" aria-label="메뉴 열기" class="hamburger">☰</button>
     </header>
+    <main>
+        <section class="hero">
+            <h1>지구의 궤도를 넘어, 달로</h1>
+            <p>오르비타 항공이 새로운 여행을 엽니다.</p>
+            <form class="ticket-box">
+                <div class="field">
+                    <label for="from">출발지</label>
+                    <select id="from">
+                        <option>지구 (오르비타 우주공항)</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="to">도착지</label>
+                    <select id="to">
+                        <option>달 (고요의 바다 착륙장)</option>
+                        <option disabled>화성 (준비 중)</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="depart">출발일</label>
+                    <input type="text" id="depart" placeholder="날짜 선택">
+                </div>
+                <div class="field">
+                    <label for="return">귀환일</label>
+                    <input type="text" id="return" placeholder="날짜 선택">
+                </div>
+                <div class="field">
+                    <label for="people">인원</label>
+                    <input type="number" id="people" min="1" max="9" value="1">
+                </div>
+                <button type="button" class="ticket-btn">항공편 검색</button>
+            </form>
+        </section>
+
+        <section id="route" class="route">
+            <h2>노선 안내</h2>
+        </section>
+
+        <section id="guide" class="guide">
+            <h2>이용 안내</h2>
+        </section>
+
+        <section id="review" class="review">
+            <h2>승객 후기</h2>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ORBITA AIR. 오르비타 항공은 가상의 항공사입니다.</p>
+    </footer>
+
+    <a href="contact.html" class="floating-btn" aria-label="문의하기">
+        <span class="material-symbols-outlined">support_agent</span>
+    </a>
+
     <script src="js/common.js"></script>
+
 </body>
 </html>
