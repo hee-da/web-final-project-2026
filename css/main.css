@@ -1,0 +1,223 @@
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 80px 40px;
+    text-align: center;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(5,8,20,0.55), rgba(5,8,20,0.55)), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    letter-spacing: 0.05em;
+}
+
+.hero p {
+    font-size: 16px;
+    opacity: 0.85;
+}
+
+.ticket-box {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+    width: 100%;
+    max-width: 1100px;
+    margin-top: 32px;
+    padding: 24px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(2px);
+    color: #ffffff;
+    text-align: left;
+}
+
+.route-box {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.route-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.route-label {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+.airport {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    border-radius: 0;
+    background: transparent;
+    color: #ffffff;
+}
+
+.airport .code {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.airport .name {
+    font-size: 13px;
+    opacity: 0.8;
+    white-space: nowrap;
+}
+
+.airport .arrow {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.route-icon {
+    justify-self: center;
+    padding-bottom: 16px;
+    opacity: 0.7;
+}
+
+.combo {
+    position: relative;
+}
+
+.combo-btn {
+    position: relative;
+}
+
+.combo-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--header-bg);
+    color: var(--text);
+}
+
+.combo-list.open {
+    display: block;
+}
+
+.combo-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.combo-list li:hover,
+.combo-list .selected {
+    background: var(--bg);
+}
+
+.combo-list .code {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.combo-list .disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field label {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+.field input,
+.field select {
+    padding: 10px 4px;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    border-radius: 0;
+    background: transparent;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.field input::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+.field input:focus {
+    outline: none;
+    border-bottom-color: #ffffff;
+}
+
+.ticket-btn {
+    padding: 11px 12px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.ticket-btn:hover {
+    opacity: 0.85;
+}
+
+/* 태블릿 */
+@media (max-width: 1439px) {
+    .ticket-box {
+        grid-template-columns: repeat(4,1fr);
+    }
+
+    .route-box {
+        grid-column: 1 / -1;
+    }
+}
+
+/* 모바일 */
+@media (max-width: 767px) {
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+    
+    .hero p {
+        font-size: 14px;
+    }
+
+    .ticket-box {
+        grid-template-columns: 1fr;
+    }
+}

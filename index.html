@@ -42,19 +42,35 @@
             <h1>지구의 궤도를 넘어, 달로</h1>
             <p>오르비타 항공이 새로운 여행을 엽니다.</p>
             <form class="ticket-box">
-                <div class="field">
-                    <label for="from">출발지</label>
-                    <select id="from">
-                        <option>지구 (오르비타 우주공항)</option>
-                    </select>
+                <div class="route-box">
+                    <div class="route-item">
+                        <span class="route-label">출발지</span>
+                        <div class="airport">
+                            <span class="code">ORB</span>
+                            <span class="name">지구 | 오르비타 우주공항</span>
+                        </div>
+                    </div>
+                    <span class="material-symbols-outlined route-icon" aria-hidden="true">sync_alt</span>
+                    <div class="route-item combo">
+                        <span class="route-label">도착지</span>
+                        <button type="button" class="combo-btn airport" aria-label="도착지 선택">
+                            <span class="code">MTQ</span>
+                            <span class="name">달 | 고요의 바다 착륙장</span>
+                            <span class="material-symbols-outlined arrow">expand_more</span>
+                        </button>
+                        <ul class="combo-list">
+                            <li class="selected">
+                                <span class="code">MTQ</span>
+                                <span class="name">달 (고요의 바다 착륙장)</span>
+                            </li>
+                            <li class="disabled">
+                                <span class="code">MRS</span>
+                                <span class="name">화성 (준비 중)</span>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="field">
-                    <label for="to">도착지</label>
-                    <select id="to">
-                        <option>달 (고요의 바다 착륙장)</option>
-                        <option disabled>화성 (준비 중)</option>
-                    </select>
-                </div>
+
                 <div class="field">
                     <label for="depart">출발일</label>
                     <input type="text" id="depart" placeholder="날짜 선택">
@@ -93,6 +109,7 @@
     </a>
 
     <script src="js/common.js"></script>
+    <script src="js/main.js"></script>
 
 </body>
 </html>
