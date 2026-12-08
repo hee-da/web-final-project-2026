@@ -12,25 +12,30 @@
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
 </head>
 <body>
     <header>
-        <a href="index.html">ORBITA AIR</a>
+        <a href="index.html" class="logo">ORBITA AIR</a>
         <nav>
-            <ul>
+            <ul class="menu">
                 <li><a href="index.html#route">노선 안내</a></li>
                 <li><a href="index.html#guide">이용 안내</a></li>
                 <li><a href="index.html#review">승객 후기</a></li>
                 <li><a href="contact.html">문의하기</a></li>
             </ul>
         </nav>
-        <div>
-            <button type="button" aria-label="언어 선택">KO</button>
-            <button type="button" id="theme">다크모드</button>
+        <div class="header-btns">
+            <button type="button" aria-label="언어 선택">
+                <span class="material-symbols-outlined">language</span>
+            </button>
+            <button type="button" id="theme" aria-label="다크모드">
+                <span class="material-symbols-outlined">dark_mode</span>
+            </button>
             <button type="button">로그인</button>
             <button type="button">회원가입</button>
         </div>
-        <button type="button" aria-label="메뉴 열기">☰</button>
+        <button type="button" aria-label="메뉴 열기" class="hamburger">☰</button>
     </header>
 </body>
 </html>
