@@ -59,6 +59,7 @@ header {
     border: 1px solid var(--border);
     border-radius: 8px;
     color: var(--text);
+    transition: color 1s;
 }
 
 .header-btns button:hover {
@@ -73,6 +74,11 @@ header {
 
 .material-symbols-outlined {
     font-size: 22px;
+}
+
+.dark #theme {
+    color: var(--primary);
+    text-shadow: 0 0 8px var(--primary);
 }
 
 @media (max-width: 767px) {
