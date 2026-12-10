@@ -30,3 +30,14 @@ flatpickr('#return', {
     dateFormat: 'Y-m-d',
     minDate: 'today'
 });
+
+const routeSwiper = new Swiper('.route-swiper', {
+    loop: true,
+    autoplay: {
+        delay: 4000
+    },
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
+    }
+});

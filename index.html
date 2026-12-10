@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/dark.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
 </head>
@@ -91,6 +92,27 @@
 
         <section id="route" class="route">
             <h2>노선 안내</h2>
+            <div class="swiper route-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide slide-moon">
+                        <div class="slide-text">
+                            <span class="slide-tag">운항 중</span>
+                            <h3>지구 ↔ 달</h3>
+                            <p>오르비타 우주공항에서 고요의 바다 착륙장까지</p>
+                            <a href="contact.html" class="slide-btn">예약 문의</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide slide-mars">
+                        <div class="slide-text">
+                            <span class="slide-tag">Coming Soon</span>
+                            <h3>다음 궤도, 화성</h3>
+                            <p>화성 노선을 준비하고 있습니다.</p>
+                            <a href="contact.html" class="slide-btn">오픈 알림 문의</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>            </div>
         </section>
 
         <section id="guide" class="guide">
@@ -112,6 +134,7 @@
     <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
     <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ko.js"></script>
     <script src="js/common.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
