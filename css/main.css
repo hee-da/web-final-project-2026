@@ -317,6 +317,59 @@
     opacity: 0.75;
 }
 
+/* ======= 승객 후기 ======= */
+.review {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+    text-align: center;
+}
+
+.review h2 {
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+.review-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.review-item {
+    padding: 0 32px;
+    border-left: 1px solid var(--border);
+}
+
+.review-item:first-child {
+    border-left: none;
+}
+
+.review-item blockquote::before {
+    content: "“";
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 56px;
+    line-height: 1;
+    color: var(--primary);
+}
+
+.review-item blockquote p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.more-btn {
+    margin-top: 40px;
+    padding: 10px 24px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--text);
+}
+
+.more-btn:hover {
+    border-color: var(--primary);
+}
+
 /* 태블릿 */
 @media (max-width: 1439px) {
     .ticket-box {
@@ -366,7 +419,19 @@
     .slide-text h3 {
         font-size: 22px;
     }
-    .card_list {
+    .card-list {
         grid-template-columns: 1fr;
+    }
+    .review-list {
+        grid-template-columns: 1fr;
+    }
+    .review-item {
+        padding: 24px 0;
+        border-left: none;
+        border-top: 1px solid var(--border);
+    }
+
+    .review-item:first-child {
+        border-top: none;
     }
 }
