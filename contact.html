@@ -38,10 +38,56 @@
         <button type="button" aria-label="메뉴 열기" class="hamburger">☰</button>
     </header>
 
+    <main class="contact">
+        <h1>문의하기</h1>
+        <form class="contact-form">
+            <div class="field" id="nameField">
+                <label for="name">이름
+                    <span class="required">*</span>
+                </label>
+                <input type="text" id="name">
+                <p class="msg">이름을 입력해 주세요.</p>
+            </div>
+            <div class="field" id="phoneField">
+                <label for="phone">전화번호</label>
+                <input type="tel" id="phone" placeholder="010-0000-0000">
+                <p class="msg">올바른 전화번호 형식으로 입력해 주세요.</p>
+            </div>
+            <div class="field" id="emailField">
+                <label for="email">이메일
+                    <span class="required">*</span>
+                </label>
+                <input type="email" id="email" placeholder="example@email.com">
+                <p class="msg">올바른 이메일 형식으로 입력해 주세요.</p>
+            </div>
+            <div class="field" id="messageField">
+                <label for="message">문의 내용
+                    <span class="required">*</span>
+                </label>
+                <textarea id="message" rows="6" placeholder="문의 내용을 입력하세요"></textarea>
+                <p class="msg">문의 내용을 입력해 주세요.</p>
+            </div>
+            <div class="field">
+                <label for="photo">사진 첨부</label>
+                <input type="file" id="photo" accept="image/*">
+            </div>
+            <button type="button" class="submit-btn">문의하기</button>
+        </form>
+    </main>
+
+    <div class="modal">
+        <div class="modal-box">
+            <button type="button" class="close" aria-label="닫기">×</button>
+            <h2>문의가 접수되었습니다.</h2>
+            <button type="button" class="modal-ok">확인</button>
+        </div>
+    </div>
+
     <footer>
         <p>© 2026 ORBITA AIR. 오르비타 항공은 가상의 항공사입니다.</p>
     </footer>
 
     <script src="js/common.js"></script>
+    <script src="js/contact.js"></script>
 </body>
 </html>

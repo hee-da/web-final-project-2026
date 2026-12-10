@@ -1,0 +1,134 @@
+.contact {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+}
+
+.contact h1 {
+    font-size: 32px;
+    margin-bottom: 32px;
+}
+
+.field {
+    margin-bottom: 24px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.required {
+    color: #ef4444;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--header-bg);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.msg {
+    display: none;
+    margin-top: 6px;
+    font-size: 13px;
+    color: #ef4444;
+}
+
+.field.error input,
+.field.error textarea {
+    border-color: #ef4444;
+}
+
+.field.error .msg {
+    display: block;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 8px;
+    padding: 14px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.submit-btn:hover {
+    opacity: 0.85;
+}
+
+/* ======= 모달 ======= */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.6);
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-box {
+    position: relative;
+    width: 90%;
+    max-width: 420px;
+    padding: 40px 32px 32px;
+    border-radius: 16px;
+    background: var(--header-bg);
+    color: var(--text);
+    text-align: center;
+}
+
+.close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 24px;
+    color: var(--text);
+}
+
+.modal-box h2 {
+    font-size: 20px;
+}
+
+.modal-ok {
+    margin-top: 24px;
+    padding: 10px 32px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #ffffff;
+}
+
+@media (max-width: 767px) {
+    .contact {
+        padding: 48px 20px;
+    }
+    
+    .contact h1 {
+        font-size: 26px;
+    }
+}
