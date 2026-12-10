@@ -370,6 +370,31 @@
     border-color: var(--primary);
 }
 
+/* ======= 플로팅 문의 버튼 ======= */
+.floating-btn {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 90;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #ffffff;
+    transition: transform 0.3s;
+}
+
+.floating-btn:hover {
+    transform: scale(1.1);
+}
+
+.floating-btn .material-symbols-outlined {
+    font-size: 28px;
+}
+
 /* 태블릿 */
 @media (max-width: 1439px) {
     .ticket-box {
