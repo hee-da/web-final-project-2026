@@ -22,13 +22,15 @@ comboItems.forEach(function (item) {
 flatpickr('#depart', {
     locale: 'ko',
     dateFormat: 'Y-m-d',
-    minDate: 'today'
+    minDate: 'today',
+    disableMobile: true
 });
 
 flatpickr('#return', {
     locale: 'ko',
     dateFormat: 'Y-m-d',
-    minDate: 'today'
+    minDate: 'today',
+    disableMobile: true
 });
 
 const routeSwiper = new Swiper('.route-swiper', {

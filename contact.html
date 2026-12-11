@@ -60,16 +60,16 @@
                 <input type="email" id="email" placeholder="example@email.com">
                 <p class="msg">올바른 이메일 형식으로 입력해 주세요.</p>
             </div>
+            <div class="field">
+                <label for="photo">사진 첨부</label>
+                <input type="file" id="photo" accept="image/*">
+            </div>
             <div class="field" id="messageField">
                 <label for="message">문의 내용
                     <span class="required">*</span>
                 </label>
-                <textarea id="message" rows="6" placeholder="문의 내용을 입력하세요"></textarea>
+                <textarea id="message" rows="4" placeholder="문의 내용을 입력하세요"></textarea>
                 <p class="msg">문의 내용을 입력해 주세요.</p>
-            </div>
-            <div class="field">
-                <label for="photo">사진 첨부</label>
-                <input type="file" id="photo" accept="image/*">
             </div>
             <button type="button" class="submit-btn">문의하기</button>
         </form>
