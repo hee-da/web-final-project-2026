@@ -1,0 +1,485 @@
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 80px 40px;
+    text-align: center;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(5,8,20,0.55), rgba(5,8,20,0.55)), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    letter-spacing: 0.05em;
+}
+
+.hero p {
+    font-size: 16px;
+    opacity: 0.85;
+}
+
+.ticket-box {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+    width: 100%;
+    max-width: 1100px;
+    margin-top: 32px;
+    padding: 24px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(2px);
+    color: #ffffff;
+    text-align: left;
+}
+
+.route-box {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.route-item {
+    text-align: center;
+}
+
+.route-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+.airport {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    border-radius: 0;
+    background: transparent;
+    color: #ffffff;
+}
+
+.airport .code {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.airport .name {
+    font-size: 13px;
+    opacity: 0.8;
+    white-space: nowrap;
+}
+
+.airport .arrow {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.route-icon {
+    justify-self: center;
+    padding-bottom: 16px;
+    opacity: 0.7;
+}
+
+.combo {
+    position: relative;
+}
+
+.combo-btn {
+    position: relative;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.combo-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 12px;
+    background: rgba(11,16,32,0.85);
+    backdrop-filter: blur(12px);
+    color: #ffffff;
+}
+
+.combo-list.open {
+    display: block;
+}
+
+.combo-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.combo-list li:hover,
+.combo-list .selected {
+    background: rgba(255,255,255,0.1);
+}
+
+.combo-list .code {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.combo-list .disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+.field input {
+    width: 100%;
+    color-scheme: dark;
+}
+
+.field input,
+.field select {
+    padding: 10px 4px;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    border-radius: 0;
+    background: transparent;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.field input::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+.field input:focus {
+    outline: none;
+    border-bottom-color: #ffffff;
+}
+
+.ticket-btn {
+    padding: 11px 12px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.ticket-btn:hover {
+    opacity: 0.85;
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.selected:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.route h2,
+.guide h2,
+.review h2 {
+    margin-bottom: 24px;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
+
+/* ======= 배너 슬라이더 ======= */
+.route {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.route-swiper {
+    height: 360px;
+    border-radius: 16px;
+    --swiper-navigation-color: #ffffff;
+    --swiper-navigation-size: 28px;
+}
+
+.swiper-slide {
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+.slide-moon {
+    background-image: linear-gradient(90deg, rgba(5,8,20,0.8), rgba(5,8,20,0.1)), url("../images/moon.png");
+    background-position: center 30%;
+}
+
+.slide-mars {
+    background-image: linear-gradient(90deg, rgba(5,8,20,0.8), rgba(5,8,20,0.1)), url("../images/mars.png");
+    background-position: center 70%;
+}
+
+.slide-text {
+    max-width: 480px;
+}
+
+.slide-tag {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    opacity: 0.8;
+}
+
+.slide-text h3 {
+    font-size: 30px;
+}
+
+.slide-text h3 .material-symbols-outlined {
+    font-size: 1em;
+    vertical-align: middle;
+}   
+
+.slide-text h3,
+.slide-text p {
+    margin-top: 12px;
+}
+
+.slide-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+}
+
+.slide-btn:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* ======= 카드 그리드 ======= */
+#guide,
+#review {
+    scroll-margin-top: 80px;
+}
+
+.guide {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    aspect-ratio: 1 / 1;
+    padding: 28px 24px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--header-bg);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card-icon {
+    font-size: 32px;
+    color: var(--primary);
+}
+
+.card h3 {
+    margin: 16px 0 8px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.75;
+}
+
+/* ======= 승객 후기 ======= */
+.review {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+    text-align: center;
+}
+
+.review-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.review-item {
+    padding: 0 32px;
+    border-left: 1px solid var(--border);
+}
+
+.review-item:first-child {
+    border-left: none;
+}
+
+.review-item blockquote::before {
+    content: "“";
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 56px;
+    line-height: 1;
+    color: var(--primary);
+}
+
+.review-item blockquote p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.more-btn {
+    margin-top: 40px;
+    padding: 10px 24px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--text);
+}
+
+.more-btn:hover {
+    border-color: var(--primary);
+}
+
+/* ======= 플로팅 문의 버튼 ======= */
+.floating-btn {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 90;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #ffffff;
+    transition: transform 0.3s;
+}
+
+.floating-btn:hover {
+    transform: scale(1.1);
+}
+
+.floating-btn .material-symbols-outlined {
+    font-size: 28px;
+}
+
+/* 태블릿 */
+@media (max-width: 1439px) {
+    .ticket-box {
+        grid-template-columns: repeat(4,1fr);
+    }
+
+    .route-box {
+        grid-column: 1 / -1;
+    }
+}
+
+/* 모바일 */
+@media (max-width: 767px) {
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+    
+    .hero p {
+        font-size: 14px;
+    }
+
+    .ticket-box {
+        grid-template-columns: 1fr;
+    }
+
+    .airport .name {
+        white-space: normal;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .route h2,
+    .guide h2,
+    .review h2 {
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+
+    .route-swiper {
+        height: 300px;
+    }
+    
+    .swiper-slide {
+        padding: 0 48px;
+    }
+
+    .slide-text h3 {
+        font-size: 22px;
+    }
+
+    .card-list {
+        grid-template-columns: repeat(2,1fr);
+        gap: 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .card h3 {
+        font-size: 15px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+    
+    .review-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .review-item {
+        padding: 24px 0;
+        border-left: none;
+        border-top: 1px solid var(--border);
+    }
+
+    .review-item:first-child {
+        border-top: none;
+    }
+}

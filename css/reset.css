@@ -1,0 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+body, h1, h2, h3, h4, p, ul, ol {
+    margin: 0px;
+    padding: 0px;
+}
+ul, ol {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+button {
+    border: none;
+    background: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+img {
+    max-width: 100%;
+    display: block;
+}

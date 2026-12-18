@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오르비타 항공 | 항공권 예약</title>
+    <meta name="description" content="지금 오르비타 항공에서 달 여행을 예약하세요. 안전한 우주 비행과 프리미엄 기내 서비스로 특별한 여정을 선사합니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="오르비타 항공 | 항공권 예약">
+    <meta property="og:description" content="지금 오르비타 항공에서 달 여행을 예약하세요. 안전한 우주 비행과 프리미엄 기내 서비스로 특별한 여정을 선사합니다.">
+    <meta property="og:site_name" content="오르비타 항공">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/dark.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">ORBITA AIR</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="#route">노선 안내</a></li>
+                <li><a href="#guide">이용 안내</a></li>
+                <li><a href="#review">승객 후기</a></li>
+                <li><a href="contact.html">문의하기</a></li>
+            </ul>
+        </nav>
+        <div class="header-btns">
+            <button type="button" aria-label="언어 선택">
+                <span class="material-symbols-outlined">language</span>
+            </button>
+            <button type="button" id="theme" aria-label="다크모드">
+                <span class="material-symbols-outlined">dark_mode</span>
+            </button>
+            <button type="button">로그인</button>
+            <button type="button">회원가입</button>
+        </div>
+        <button type="button" aria-label="메뉴 열기" class="hamburger">☰</button>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>지구의 궤도를 넘어, 달로</h1>
+            <p>오르비타 항공이 새로운 여행을 엽니다.</p>
+            <form class="ticket-box">
+                <div class="route-box">
+                    <div class="route-item">
+                        <span class="route-label">출발지</span>
+                        <div class="airport">
+                            <span class="code">ORB</span>
+                            <span class="name">지구 | 오르비타 우주공항</span>
+                        </div>
+                    </div>
+                    <span class="material-symbols-outlined route-icon" aria-hidden="true">sync_alt</span>
+                    <div class="route-item combo">
+                        <span class="route-label">도착지</span>
+                        <button type="button" class="combo-btn airport" aria-label="도착지 선택">
+                            <span class="code">MTQ</span>
+                            <span class="name">달 | 고요의 바다 착륙장</span>
+                            <span class="material-symbols-outlined arrow">expand_more</span>
+                        </button>
+                        <ul class="combo-list">
+                            <li class="selected">
+                                <span class="code">MTQ</span>
+                                <span class="name">달 | 고요의 바다 착륙장</span>
+                            </li>
+                            <li class="disabled">
+                                <span class="code">MRS</span>
+                                <span class="name">화성 (준비 중)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="depart">출발일</label>
+                    <input type="text" id="depart" placeholder="날짜 선택">
+                </div>
+                <div class="field">
+                    <label for="return">귀환일</label>
+                    <input type="text" id="return" placeholder="날짜 선택">
+                </div>
+                <div class="field">
+                    <label for="people">인원</label>
+                    <input type="number" id="people" min="1" max="9" value="1">
+                </div>
+                <button type="button" class="ticket-btn">항공편 검색</button>
+            </form>
+        </section>
+
+        <section id="route" class="route">
+            <h2>노선 안내</h2>
+            <div class="swiper route-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide slide-moon">
+                        <div class="slide-text">
+                            <span class="slide-tag">운항 중</span>
+                            <h3>지구 <span class="material-symbols-outlined" aria-hidden="true">sync_alt</span> 달</h3>
+                            <p>오르비타 우주공항에서 고요의 바다 착륙장까지</p>
+                            <a href="contact.html" class="slide-btn">예약 문의</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide slide-mars">
+                        <div class="slide-text">
+                            <span class="slide-tag">Coming Soon</span>
+                            <h3>다음 궤도, 화성</h3>
+                            <p>가장 먼저 소식을 받아 보세요.</p>
+                            <a href="contact.html" class="slide-btn">오픈 알림 문의</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </section>
+
+        <section id="guide" class="guide">
+            <h2>이용 안내</h2>
+            <ul class="card-list">
+                <li class="card">
+                    <span class="material-symbols-outlined card-icon" aria-hidden="true">campaign</span>
+                    <h3>공지사항</h3>
+                    <p>12월 노선 운항 일정과 우주공항 점검 안내</p>
+                </li>
+                <li class="card">
+                    <span class="material-symbols-outlined card-icon" aria-hidden="true">luggage</span>
+                    <h3>탑승 준비 안내</h3>
+                    <p>체크인 및 수하물 규정</p>
+                </li>
+                <li class="card">
+                    <span class="material-symbols-outlined card-icon" aria-hidden="true">health_and_safety</span>
+                    <h3>여행자 보험</h3>
+                    <p>궤도 비행부터 달 체류까지 보장</p>
+                </li>
+                <li class="card">
+                    <span class="material-symbols-outlined card-icon" aria-hidden="true">shopping_bag</span>
+                    <h3>굿즈샵</h3>
+                    <p>오르비타 기념 굿즈 준비 중</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="review" class="review">
+            <h2>승객 후기</h2>
+            <ul class="review-list">
+                <li class="review-item">
+                    <blockquote>
+                        <p>달에서 바라본 지구가 너무 아름다웠어요. 다시 가고 싶습니다.</p>
+                    </blockquote>
+                </li>
+                <li class="review-item">
+                    <blockquote>
+                        <p>결혼 10주년 여행으로 달에 다녀왔어요. 이보다 특별한 기념일은 없을 거예요.</p>
+                    </blockquote>
+                </li>
+                <li class="review-item">
+                    <blockquote>
+                        <p>우주 비행이라 긴장했는데, 탑승 전 안내가 꼼꼼해서 금방 마음이 놓였어요.</p>
+                    </blockquote>
+                </li>
+            </ul>
+            <button type="button" class="more-btn">후기 더보기 →</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ORBITA AIR. 오르비타 항공은 가상의 항공사입니다.</p>
+    </footer>
+
+    <a href="contact.html" class="floating-btn" aria-label="문의하기">
+        <span class="material-symbols-outlined">support_agent</span>
+    </a>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ko.js"></script>
+    <script src="js/common.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
